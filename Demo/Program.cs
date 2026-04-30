@@ -20,13 +20,23 @@ class Program
         }
     }
 
+    static void AddTask()
+    {
+        /* Console.Write("Enter new task: ");
+        string task = Console.ReadLine();
+
+        File.AppendAllText(filePath, task + Environment.NewLine);
+        Console.WriteLine("Task added!"); */
+    }
+
     static void Main()
     {
         while (true)
         {
             Console.WriteLine("\n=== TASK APP ===");
             Console.WriteLine("1. Show Tasks");
-            Console.WriteLine("2. Exit");
+            Console.WriteLine("2. Add Task");
+            Console.WriteLine("3. Exit");
 
             Console.Write("Choose: ");
             string choice = Console.ReadLine();
@@ -36,6 +46,10 @@ class Program
                 ShowTasks();
             }
             else if (choice == "2")
+            {
+                AddTask();
+            }
+            else if (choice == "3")
             {
                 break;
             }
