@@ -22,11 +22,11 @@ class Program
 
     static void AddTask()
     {
-        /* Console.Write("Enter new task: ");
+        Console.Write("Enter new task: ");
         string task = Console.ReadLine();
 
         File.AppendAllText(filePath, task + Environment.NewLine);
-        Console.WriteLine("Task added!"); */
+        Console.WriteLine("Task added!");
     }
 
     static void Main()
